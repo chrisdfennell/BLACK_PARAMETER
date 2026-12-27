@@ -1,5 +1,7 @@
 # BLACK PARAMETER
 
+[![The project in numbers](https://chrisdfennell.github.io/img/badges/repo/BLACK_PARAMETER.svg)](https://github.com/chrisdfennell/BLACK_PARAMETER)
+
 > A Splinter Cell–style techno-thriller set in the world of frontier AI.
 > Near-future, 2031. The strategic high ground is no longer territory or oil — it is intelligence itself.
 
